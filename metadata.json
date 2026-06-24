@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero",
+  "description": "A civic issue reporting web app where citizens report local problems like potholes, streetlights, and waste, upvote or verify reports, and track resolution status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
